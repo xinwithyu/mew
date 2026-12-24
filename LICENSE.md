@@ -1,4 +1,4 @@
-Required Notice: Copyright (c) 2026 mew猫机 (https://github.com/xinwithyu/mew)
+Required Notice: Copyright (c) 2026 电子兔, 苏苏脆脆 (https://github.com/xinwithyu/mew)
 
 # PolyForm Noncommercial License 1.0.0
 
