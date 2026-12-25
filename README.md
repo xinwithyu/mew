@@ -1,3 +1,5 @@
+<img src="icon-192.png" width="96" alt="mew猫机的图标，一只织出来的小黑猫">
+
 # mew猫机
 
 像素黑猫小手机，一个网页文件就是全部。
@@ -6,7 +8,7 @@
 
 ## 怎么用
 
-下载 `index.html`，用浏览器打开就行。也可以放到 GitHub Pages、Cloudflare Pages 这类静态托管上。
+下载 `index.html`，用浏览器打开就行。也可以放到 GitHub Pages、Cloudflare Pages 这类静态托管上。放到托管上的时候，把三张图标图片（`icon-192.png`、`icon-512.png`、`apple-touch-icon.png`）跟 `index.html` 放在一起，添加到手机桌面就是这只小黑猫。
 
 要让角色说话，需要在设置里填你自己的 AI 接口（兼容 OpenAI 格式）。
 
